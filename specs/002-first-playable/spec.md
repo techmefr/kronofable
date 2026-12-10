@@ -1,0 +1,2 @@
+# First playable specification
+Draft. One original discovery chapter, solo and Discord, free-form actions, optional hints, narrative combat, durable events, safe resume and cost limits. Acceptance: replay restores state; no secret leakage; duplicate inputs do not duplicate consequences; timeout policy enforced; budget reserved before calls; test decisive victory without HP and a changed location on return.

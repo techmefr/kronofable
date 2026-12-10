@@ -1,0 +1,2 @@
+# Kronofable
+Une fabrique ouverte d'aventures interactives : solo, entre amis sur télévision, à distance ou en asynchrone. Un MJ IA accompagne les joueurs, mémorise leurs décisions et met en scène les événements. Les créateurs peuvent concevoir, tester et partager leurs propres aventures. Première découverte gratuite, puis objectif de 2,99 à 9,99 € par groupe, paiement individuel ou partagé. Logiciel auto-hébergeable et service hébergé facultatif. Projet en conception, tarifs non validés.

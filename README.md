@@ -1,18 +1,16 @@
 # Kronofable
 
-Open-source AI-powered interactive storytelling and RPG platform.
+Open-source AI-powered RPG and cinematic storytelling platform (license pending). Play solo, on a shared screen, remotely or asynchronously. Create and share adventures across genres.
 
-Play solo, together on a shared screen, remotely in real time, or asynchronously. Create and share adventures across genres. A persistent world, cinematic storytelling, dynamic narrative combat and accessible pricing are central to the project.
+Status: foundation stage, not playable yet.
 
-## Project status
-Design and foundation stage; no playable release yet.
-
-## Documentation
-- [Product vision](docs/vision.md)
+- [Vision](docs/vision.md)
 - [Architecture](docs/architecture.md)
+- [Gameplay](docs/gameplay.md)
 - [Business model](docs/business-model.md)
+- [Art direction](docs/art-direction.md)
 - [Roadmap](ROADMAP.md)
-- [Agent instructions](AGENTS.md)
-- [Skill index](.agents/skills/INDEX.md)
-
-The hosted service will offer a free first adventure and target €2.99–€9.99 per group/session. Self-hosting will remain available, subject to provider costs. License selection is pending; no blanket redistribution permission is implied until a license is adopted.
+- [Skills](.agents/skills/INDEX.md)
+- [Agents](agents/INDEX.md)
+- [Research policy](references/INDEX.md)
+- [Constitution](.specify/memory/constitution.md)
