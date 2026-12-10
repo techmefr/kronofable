@@ -1,2 +1,2 @@
-# agent-runtime
-Planned module. Define contracts and acceptance tests before implementation.
+# Agent runtime
+Local capability broker prototype. It enforces role-specific skill allowlists, bounded invocations and separate producer/review packets. No tool execution is exposed by this interface. The supplied provider must actually establish a new conversation and respect scoped inputs; separate adapter objects alone do not prove isolation. A candidate PASS is never promoted to an accepted gate in this prototype. Evidence verification, authentication, provider integration, timeout and metering are not implemented. Do not use this as a production security boundary.

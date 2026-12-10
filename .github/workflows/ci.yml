@@ -11,4 +11,5 @@ jobs:
         with:
           node-version: '22.16.0'
       - run: npm run validate
+      - run: node scripts/validate-agents.mjs
       - run: npm test
