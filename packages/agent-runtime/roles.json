@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "roles": {
+    "game-master": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "game-master",
+        "combat",
+        "player-assistance",
+        "game-pacing"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "story-director": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "story-direction",
+        "world-simulation"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "cinematic-director": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "cinematic-direction",
+        "visual-direction"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "narrator": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "story-direction",
+        "player-experience"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "actor": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "character-management",
+        "narrative-memory"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "archivist": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "narrative-memory"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "combat-director": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "combat",
+        "game-pacing",
+        "multiplayer"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "sound-director": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "sound-direction",
+        "asset-management"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "art-director": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "visual-direction",
+        "cinematic-direction"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "asset-curator": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "asset-management",
+        "visual-direction"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "player-companion": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "ai-companions",
+        "multiplayer"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "adventure-creator": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "adventure-creation",
+        "story-direction",
+        "game-design"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "world-builder": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "world-building",
+        "world-simulation"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    },
+    "guardian": {
+      "capabilities": [
+        "read-evidence",
+        "read-rules",
+        "load-skill"
+      ],
+      "skills": [
+        "quality-assurance",
+        "narrative-memory"
+      ],
+      "review": "cold",
+      "maxCalls": 1
+    },
+    "evaluator": {
+      "capabilities": [
+        "read-evidence",
+        "read-rules",
+        "load-skill"
+      ],
+      "skills": [
+        "quality-assurance"
+      ],
+      "review": "cold",
+      "maxCalls": 1
+    },
+    "budget-controller": {
+      "capabilities": [
+        "read-context",
+        "load-skill",
+        "propose"
+      ],
+      "skills": [
+        "asset-management",
+        "quality-assurance"
+      ],
+      "review": "producer",
+      "maxCalls": 1
+    }
+  }
+}
