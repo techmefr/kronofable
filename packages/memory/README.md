@@ -1,2 +1,2 @@
-# memory
-Planned module. Define contracts and acceptance tests before implementation.
+# Memory
+Local visibility-filtered lexical retrieval. PostgreSQL, pgvector, indexing, event provenance and authenticated authorization remain planned.
