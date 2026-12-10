@@ -1,0 +1,30 @@
+import {resolve} from 'node:path';
+import {LocalStore} from '../../packages/memory/local-store.ts';
+import {LocalGame} from '../../packages/engine/local-game.ts';
+import {createLocalRuntime} from '../../packages/agent-runtime/local.ts';
+import {createAgentNarrator} from '../../packages/narrative/index.ts';
+import {initial,scriptedNarrator} from '../../adventures/discovery/index.ts';
+import {initialFr,scriptedNarratorFr} from '../../adventures/discovery/french.ts';
+import {createLocalServer} from './server.ts';
+import type {GameEvent} from '../../packages/contracts/index.ts';
+const root=process.cwd();
+const mode=process.env.KRONOFABLE_MODE??'scripted';
+if(mode!=='scripted'&&mode!=='ai')throw Error('KRONOFABLE_MODE must be scripted or ai');
+const language=process.env.KRONOFABLE_LANGUAGE??'fr';
+if(language!=='fr'&&language!=='en')throw Error('KRONOFABLE_LANGUAGE must be fr or en');
+const port=Number(process.env.KRONOFABLE_PORT??4173);
+if(!Number.isInteger(port)||port<1||port>65535)throw Error('Invalid port');
+const limit=Number(process.env.KRONOFABLE_MAX_CALLS??20);
+const start=language==='fr'?initialFr:initial;
+const store=new LocalStore(resolve(root,process.env.KRONOFABLE_SAVE??'.kronofable-web-'+mode+'-'+language+'.json'));
+let factory=(history:GameEvent[])=>language==='fr'?scriptedNarratorFr:scriptedNarrator;
+if(mode==='ai'){
+ const url=process.env.KRONOFABLE_PROVIDER_URL,model=process.env.KRONOFABLE_MODEL;
+ if(!url||!model)throw Error('Set KRONOFABLE_PROVIDER_URL and KRONOFABLE_MODEL');
+ const runtime=await createLocalRuntime(root,{url,model,apiKey:process.env.KRONOFABLE_API_KEY});
+ factory=history=>createAgentNarrator(runtime,language,()=>history);
+}
+const saved=await store.load(start,mode,language);
+const game=new LocalGame(start,store,saved,factory,limit);
+const server=createLocalServer(game,resolve(root,'apps/web'));
+server.listen(port,'127.0.0.1',()=>console.log('Kronofable local: http://127.0.0.1:'+port+' ('+mode+')'));

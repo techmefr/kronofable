@@ -9,3 +9,4 @@ private-sources/
 *.pdf
 *.zip
 .kronofable-save.json*
+.kronofable-web-*.json*
