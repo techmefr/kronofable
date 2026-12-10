@@ -1,7 +1,8 @@
 export class Budget {
  private pending=new Map<string,{micros:number;images:number}>();
  private used=0;private images=0;
- constructor(readonly limitMicros:number,readonly imageLimit=30){if(!Number.isSafeInteger(limitMicros)||limitMicros<0||!Number.isSafeInteger(imageLimit)||imageLimit<0)throw new Error('Invalid limits');}
+ readonly limitMicros:number; readonly imageLimit:number;
+ constructor(limitMicros:number,imageLimit=30){this.limitMicros=limitMicros;this.imageLimit=imageLimit;if(!Number.isSafeInteger(limitMicros)||limitMicros<0||!Number.isSafeInteger(imageLimit)||imageLimit<0)throw new Error('Invalid limits');}
  reserve(id:string,micros:number,images=0){
   if(!id||this.pending.has(id)||!Number.isSafeInteger(micros)||micros<0||!Number.isSafeInteger(images)||images<0)throw new Error('Invalid reservation');
   const p=[...this.pending.values()];if(this.used+p.reduce((s,x)=>s+x.micros,0)+micros>this.limitMicros||this.images+p.reduce((s,x)=>s+x.images,0)+images>this.imageLimit)throw new Error('Budget exceeded');
