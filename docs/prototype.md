@@ -1,0 +1,3 @@
+# Offline prototype
+
+Requires Node 22.16+. Run `npm run validate`, `npm test`, `npm run demo`. No dependencies or API keys required. Type `observe`, then `restore seal` to complete the scripted demonstration. The local save file persists events; delete it to restart. This is not a real LLM integration or multiplayer service. Core modules demonstrate validation, replay, reservations, deadlines, memory filtering and selective skill loading. Production authentication, durable database transactions, actual provider metering, real-time transports, semantic retrieval, billing and human playtests remain pending. Node type stripping executes TypeScript but does not type-check it.

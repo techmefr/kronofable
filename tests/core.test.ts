@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {Session,replay} from '../packages/engine/index.ts';
+import {Budget} from '../packages/budget-manager/index.ts';
+import {Round} from '../packages/multiplayer/index.ts';
+import {retrieve} from '../packages/memory/index.ts';
+import {initial,scriptedNarrator} from '../adventures/discovery/index.ts';
+test('decisive action without HP and persistent replay',async()=>{const s=new Session(initial,scriptedNarrator);await s.submit({id:'a',actorId:'p',text:'observe',expectedVersion:0});await s.submit({id:'b',actorId:'p',text:'restore seal',expectedVersion:1});assert.equal(s.snapshot().entities.guardian.defeated,true);assert.deepEqual(replay(initial,s.events()),s.snapshot());});
+test('duplicate action is idempotent and stale rejected',async()=>{const s=new Session(initial,scriptedNarrator);const a={id:'a',actorId:'p',text:'observe',expectedVersion:0};assert.deepEqual(await s.submit(a),await s.submit(a));assert.equal(s.events().length,1);await assert.rejects(s.submit({...a,id:'b'}),/Stale/);});
+test('invalid outcome is atomic',async()=>{const s=new Session(initial,{async propose(){return {narration:'invalid',changes:[{kind:'fact',key:'ok',value:'yes'},{kind:'defeat',entityId:'missing'}]};}});await assert.rejects(s.submit({id:'a',actorId:'p',text:'x',expectedVersion:0}));assert.deepEqual(s.snapshot(),initial);});
+test('budget reservation and cap',()=>{const b=new Budget(100,30);b.reserve('a',80,20);assert.throws(()=>b.reserve('b',30,1));b.settle('a',60,20);assert.throws(()=>b.reserve('c',1,11));assert.equal(b.snapshot().usedMicros,60);});
+test('round resolves early or passes missing players',()=>{const r=new Round(['a','b'],100);r.submit('a','hide',10);assert.throws(()=>r.resolve(20));assert.deepEqual(r.resolve(100),[{player:'a',action:'hide'},{player:'b',action:null}]);assert.throws(()=>r.submit('b','run',101));});
+test('memory isolates campaigns and secrets',()=>{const m=[{campaignId:'a',text:'seal',visibility:'public' as const,sequence:1},{campaignId:'a',text:'secret seal',visibility:'gm' as const,sequence:2},{campaignId:'b',text:'seal',visibility:'public' as const,sequence:3}];assert.equal(retrieve(m,'a','character:p','seal').length,1);});

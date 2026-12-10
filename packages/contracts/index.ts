@@ -1,0 +1,9 @@
+export type Mode = 'solo' | 'party' | 'live' | 'async';
+export type Visibility = 'public' | 'gm' | `character:${string}`;
+export type Entity = { id: string; label: string; conditions: string[]; defeated: boolean };
+export type State = { campaignId: string; version: number; mode: Mode; entities: Record<string, Entity>; facts: Record<string,string>; scene: string };
+export type Change = { kind:'condition'; entityId:string; value:string } | { kind:'defeat'; entityId:string } | { kind:'fact'; key:string; value:string } | { kind:'scene'; value:string } | { kind:'mode'; value:Mode };
+export type Proposal = { narration: string; changes: Change[] };
+export type Action = { id:string; actorId:string; text:string; expectedVersion:number };
+export type GameEvent = { actionId:string; actorId:string; version:number; narration:string; changes:Change[] };
+export type Narrator = { propose(state:Readonly<State>,action:Readonly<Action>):Promise<Proposal> };

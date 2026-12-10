@@ -8,3 +8,4 @@ research/
 private-sources/
 *.pdf
 *.zip
+.kronofable-save.json*
