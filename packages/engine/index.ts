@@ -25,8 +25,8 @@ export function replay(initial:State,events:GameEvent[]):State{
  return state;
 }
 export class Session {
- private state:State; private history:GameEvent[]; private busy=false;
- constructor(initial:State,private readonly narrator:Narrator,events:GameEvent[]=[]){this.history=structuredClone(events);this.state=replay(initial,this.history);}
+ private state:State; private history:GameEvent[]; private busy=false; private readonly narrator:Narrator;
+ constructor(initial:State,narrator:Narrator,events:GameEvent[]=[]){this.narrator=narrator;this.history=structuredClone(events);this.state=replay(initial,this.history);}
  snapshot(){return structuredClone(this.state);}
  events(){return structuredClone(this.history);}
  async submit(action:Action):Promise<GameEvent>{
