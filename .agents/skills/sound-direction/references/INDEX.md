@@ -1,7 +1,7 @@
 # Reference index
-Planned techniques; files will be authored and reviewed individually.
+Load only the applicable technique.
 
-- ambience — planned
-- voice — planned
-- silence — planned
-- sound-cues — planned
+- [ambience](ambience.md): Select licensed background audio fitting the place
+- [voice](voice.md): Choose stable voice profiles and pronunciation hints
+- [silence](silence.md): Use a brief pause or remove ambience to emphasize a turning point
+- [sound-cues](sound-cues.md): Use a cue to announce a change or danger

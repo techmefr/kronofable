@@ -1,8 +1,8 @@
 # Reference index
-Planned techniques; files will be authored and reviewed individually.
+Load only the applicable technique.
 
-- difficulty — planned
-- progression — planned
-- rewards — planned
-- rules — planned
-- balance — planned
+- [difficulty](difficulty.md): Adjust future challenges transparently to experience and preferences
+- [progression](progression.md): Reward milestones with meaningful new options
+- [rewards](rewards.md): Tie rewards to goals and consequences
+- [rules](rules.md): Declare resolution contracts and invariants
+- [balance](balance.md): Compare action usefulness and participation

@@ -1,9 +1,9 @@
 # Reference index
-Planned techniques; files will be authored and reviewed individually.
+Load only the applicable technique.
 
-- brief — planned
-- chapters — planned
-- variants — planned
-- branching-paths — planned
-- publication — planned
-- playtesting — planned
+- [brief](brief.md): Capture genre, audience, tone, player count, duration and desired experience
+- [chapters](chapters.md): Define playable situations, objectives, hooks and possible endings
+- [variants](variants.md): Specify alternate starting facts and consequences before play
+- [branching-paths](branching-paths.md): Build alternative routes with meaningful tradeoffs and reachable conclusions.
+- [publication](publication.md): Validate schema, licenses, accessibility, secrets separation and engine compatibility before distribution.
+- [playtesting](playtesting.md): Simulate diverse player intents and human sessions

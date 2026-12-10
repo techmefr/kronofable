@@ -1,7 +1,7 @@
 # Reference index
-Planned techniques; files will be authored and reviewed individually.
+Load only the applicable technique.
 
-- personality — planned
-- limited-knowledge — planned
-- autonomy — planned
-- cooperation — planned
+- [personality](personality.md): Maintain a distinct motivation, voice and decision style
+- [limited-knowledge](limited-knowledge.md): Retrieve only facts the companion knows or observes
+- [autonomy](autonomy.md): Propose bounded actions when invited or required
+- [cooperation](cooperation.md): Support player objectives and leave decisive choices to humans
