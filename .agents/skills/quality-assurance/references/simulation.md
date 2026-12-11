@@ -1,18 +1,30 @@
 # simulation
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires simulation.
+## When / boundary
+An authored technique or scenario needs repeatable evaluation. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Run reproducible action sequences for novice, inventive, inactive and adversarial players; supplement with human tests.
+1. Define pinned initial state, action sequence, provider behavior and acceptance criteria.
+2. Run normal, alternative, malformed and interruption cases.
+3. Record outcomes and versions.
+4. Separate simulated model behavior from real-provider tests and human play.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+Replay a guardian encounter using success, failed negotiation and disconnection fixtures.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Counting a mocked model's compliant answer as proof that a live model will comply. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Fixtures are reproducible and labeled by evidence type; unresolved behavior remains unproven.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

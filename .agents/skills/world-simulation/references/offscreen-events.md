@@ -1,18 +1,31 @@
 # offscreen events
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires offscreen events.
+## When / boundary
+An in-world trigger occurs outside the current player scene. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Advance agendas at in-world milestones; record causes and observable traces, not invisible arbitrary changes.
+1. Check relevant agenda prerequisites, elapsed fictional time and causal dependencies.
+2. Propose bounded events.
+3. Persist source and visibility.
+4. Reveal only observable consequences or earned information.
+5. Avoid arbitrary punishment.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A delayed supply wagon arrives after its route reopens, leaving new stock at a market.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Advancing a hidden threat every real-world minute while a paused group is offline without agreement. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Events follow agreed fictional-time rules and leave consistent evidence without leaking secrets.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

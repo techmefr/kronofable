@@ -1,18 +1,31 @@
 # async
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires async.
+## When / boundary
+Participants contribute at different times. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Persist decisions and deadlines; notify sparingly; resume with concise state recap.
+1. Persist a phase ID, eligible participants, deadline, time zone display and fallback.
+2. Accept idempotent submissions without forcing simultaneous presence.
+3. Resolve on quorum or deadline.
+4. Notify only relevant changes.
+5. Provide a scoped recap on return.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A group has until an announced evening deadline to select a route.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Resetting the deadline when someone opens the chat or spamming every member for every message. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Late actions follow the published policy, decisions resolve once, and returning participants receive the current state.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

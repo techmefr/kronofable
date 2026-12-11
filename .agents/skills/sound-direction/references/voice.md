@@ -1,18 +1,31 @@
 # voice
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires voice.
+## When / boundary
+Narration or character dialogue may be spoken. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Choose stable voice profiles and pronunciation hints; avoid unauthorized impersonation; fall back to text.
+1. Choose an approved stable voice profile and language.
+2. Preserve pronunciation and intelligibility.
+3. Check rights and consent for any likeness.
+4. Reserve generation budget if applicable.
+5. Provide complete text fallback.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A fictional guide uses a consistent voice while the same dialogue appears in text.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Cloning a real person's voice without authorization or changing character voices arbitrarily. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Voice identity is authorized and consistent; all meaningful spoken information is available in text.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

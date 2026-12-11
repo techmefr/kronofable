@@ -1,18 +1,31 @@
 # memory evals
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires memory evals.
+## When / boundary
+A memory mechanism claims to preserve continuity or enforce scope. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Verify changed objects, past promises, witness knowledge and long-session retrieval against canonical events.
+1. Pin a campaign fixture with temporal changes and conflicting beliefs.
+2. Replay and retrieve as distinct viewers.
+3. Check exact fact identities, source and visibility.
+4. Compare answers before and after restart.
+5. Inspect failures independently.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A bridge is destroyed in session one; after restart a returning character knows its condition only if informed.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Judging memory solely by a fluent recap. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Current facts survive replay, obsolete facts remain historical, and unauthorized viewers receive no restricted facts.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

@@ -1,18 +1,31 @@
 # cost
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires cost.
+## When / boundary
+A feature consumes paid provider resources or claims a spending cap. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Track actual provider usage per action and session; compare to caps and pricing assumptions.
+1. Record provider, model, price version, units and currency.
+2. Compare reservations against every dispatch including failed attempts.
+3. Reconcile actual usage separately from estimates.
+4. Include cached calls and overhead.
+5. Flag unknown values rather than inventing prices.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A failed image request incurs reported usage; the ledger retains that expense and releases only unused reservation.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Dividing a theoretical token estimate by a guessed price and labeling it an invoice. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Every charged or unresolved attempt is traceable; no dispatch exceeds the enforced reservation policy; unknown usage remains explicitly unreconciled.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

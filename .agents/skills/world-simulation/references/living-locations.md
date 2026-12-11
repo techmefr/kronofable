@@ -1,18 +1,31 @@
 # living locations
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires living locations.
+## When / boundary
+Players enter or revisit a place whose state may evolve. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Give places purpose, history, occupants and routes. Persist physical changes and meaningful activity on return.
+1. Read location history, function, occupants, access and relevant elapsed events.
+2. Apply credible changes.
+3. Preserve unaffected features.
+4. Expose observable evidence.
+5. Offer current affordances.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A previously flooded workshop has dried after a recorded repair but its damaged tools remain.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Resetting the workshop to its original scene description on each visit. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Revisits reflect committed changes and unchanged constraints; no unexplained reset.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

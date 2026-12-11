@@ -1,18 +1,31 @@
 # mode switching
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires mode switching.
+## When / boundary
+A campaign changes between solo, party, live or asynchronous play. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Switch at a safe checkpoint with pending actions resolved or explicitly carried forward; preserve campaign state.
+1. Require a safe checkpoint or explicit migration of pending intents.
+2. Confirm participants and consent.
+3. Preserve canonical state and permissions.
+4. Recalculate deadlines only under an announced policy.
+5. Record mode change and resume view.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A live group ends at a camp and continues asynchronously the next day.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Dropping pending votes or granting an AI control of an absent player automatically. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+State and event sequence remain intact; pending decisions are preserved or explicitly closed.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

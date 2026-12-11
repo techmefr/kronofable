@@ -31,4 +31,4 @@ Written means authored, not tested. Proven requires cited real-play evidence. No
 | [budget-controller](agents/budget-controller.md) | Written | None |
 
 ## Skills
-21 families / 122 technique references written; all require role-specific evaluations and real play. Per-skill provenance in references/origin.md. See skill catalog.
+21 families / 122 technique references expanded with ordered procedures, examples, failure modes, acceptance fixtures and trace requirements on 2026-12-11. All require role-specific behavioral evaluations and real play. The private guides were not re-read during this editorial pass; per-technique source verification remains incomplete. Per-skill provenance in references/origin.md. See skill catalog.

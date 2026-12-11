@@ -1,18 +1,31 @@
 # latency
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires latency.
+## When / boundary
+A game interaction must meet a responsiveness target. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Measure end-to-end p50 and p95 by channel and model; separate generation and delivery delays.
+1. Define start and end timestamps and clock source.
+2. Separate queue, retrieval, model, validation, persistence and delivery time.
+3. Measure representative workloads by mode.
+4. Report distribution and sample size.
+5. Distinguish perceived feedback from completion.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A server acknowledges an action immediately, then delivers the resolved result after generation.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Reporting only the fastest cached action as typical response time. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Report p50 and p95 with sample count, workload and time boundaries; failures and timeouts are not silently excluded.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

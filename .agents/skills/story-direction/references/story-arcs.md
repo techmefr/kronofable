@@ -1,18 +1,31 @@
 # story arcs
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires story arcs.
+## When / boundary
+A campaign has ongoing objectives, promises or unresolved questions. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Track promises, unresolved questions and character goals. Select developments that advance at least one thread; close or consciously defer threads at chapter boundaries.
+1. Maintain active thread IDs, stakes and relevant actors.
+2. Choose developments supported by world events and player priorities.
+3. Periodically review unresolved threads.
+4. Close or defer explicitly.
+5. Avoid overriding local agency for a planned climax.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A promised return to a village resurfaces after the party receives a message.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Forgetting an unpaid favor or forcing every story toward one ending. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Each active thread has a traceable state and resolved threads close without losing consequences.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
