@@ -1,18 +1,31 @@
 # anticipatory generation
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires anticipatory generation.
+## When / boundary
+A likely future scene may benefit from new art. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Prepare likely scenes within reserved budget, cancel obsolete jobs and never force players toward prepared art.
+1. Estimate likelihood and narrative value.
+2. Search reusable assets first.
+3. Reserve image and currency budgets.
+4. Schedule bounded work.
+5. Cancel obsolete jobs and never steer play to justify sunk costs.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+Prepare a possible harbor scene but abandon it when players take the mountain path.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Forcing the harbor route because its illustration was generated. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Abandoned branches do not affect player choice; all dispatched generations count against the cap.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

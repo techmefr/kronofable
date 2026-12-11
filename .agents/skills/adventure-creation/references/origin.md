@@ -1,5 +1,5 @@
 # adventure-creation — origin and maturity
 
-Method: adapted from the project owner's Mentis routing and provenance conventions; see the repository-level CATALOG.md and docs/agent-method.md. The technique text was authored for Kronofable from the project design discussion and general game-design mechanisms, not imported as a third-party package. The personal-use GM guides informed discussion of relevant themes; exact per-technique source verification and license audit remain incomplete. No protected source text or examples are included here.
+Method: adapted from the owner's Mentis conventions (see repository CATALOG.md). Expanded procedures and fictional examples are original project design guidance, not a transcription of external guides. The earlier discussion included private GM resources; this pass did not re-read or audit them. Do not treat this file as proof of source coverage or license clearance.
 
-2026-12-10: routing and activation/exclusion conditions made explicit. Existing technique filenames preserved to avoid broken references. Maturity: written, not tested on real play. Evidence: none. Before marking proven, record scenario, version, result and independently reviewable trace. This file is provenance, not a gameplay instruction.
+2026-12-11: expanded all 6 technique references in this family with trigger, inputs, ordered procedure, example, failure mode and acceptance fixture. Status: authored, behavioral evaluation pending. Real-play evidence: none.

@@ -1,18 +1,32 @@
 # absences
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires absences.
+## When / boundary
+A participant disconnects or misses a window. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Apply agreed fallback and protect absent characters from irreversible discretionary choices.
+1. Read agreed absence policy.
+2. Preserve identity and resources.
+3. Apply minimal fallback.
+4. Avoid irreversible discretionary choices.
+5. Summarize on return.
+6. Allow safe rejoin.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+An absent player remains in cover while the group votes on a route.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Selling the absent player's equipment to fund a plan. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+No unapproved irreversible action is attributed to the absent player.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

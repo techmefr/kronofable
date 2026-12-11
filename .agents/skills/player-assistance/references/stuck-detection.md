@@ -1,18 +1,31 @@
 # stuck detection
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires stuck detection.
+## When / boundary
+A player explicitly asks for help or repeatedly cannot progress. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Detect repeated indecision or explicit requests without inferring medical traits; offer optional help.
+1. Distinguish intentional deliberation from blocked play.
+2. Use observable signals rather than inferred diagnoses.
+3. Offer optional recap or hint.
+4. Respect decline.
+5. Avoid repeated interruptions.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+After repeated requests about where to go, offer the known routes.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Labeling a silent player as having a disorder. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Help is offered without diagnosis or coercion; declining does not trigger repeated prompts.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

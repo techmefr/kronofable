@@ -1,18 +1,31 @@
 # signature behaviors
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires signature behaviors.
+## When / boundary
+An important NPC needs a recognizable presentation cue. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Use one recognizable behavior sparingly; vary it under pressure and persist deliberate evolution.
+1. Choose one meaningful habit linked to context.
+2. Use it selectively.
+3. Vary it under pressure.
+4. Retire or change it only with a credible trigger.
+5. Avoid stereotypes.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A meticulous clerk aligns papers, then leaves them scattered when frightened.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Inserting the same gesture in every sentence. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The cue is recognizable but not repetitive; changes reflect context.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

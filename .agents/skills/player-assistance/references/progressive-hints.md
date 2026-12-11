@@ -1,18 +1,30 @@
 # progressive hints
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires progressive hints.
+## When / boundary
+A player asks for help with a challenge. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Start with a recap or gentle cue, then actionable suggestions if requested; keep solutions optional and free.
+1. Start with known objective and relevant observation.
+2. Escalate to a concrete next step only if useful or requested.
+3. Avoid secret disclosure beyond earned knowledge.
+4. Keep help free and optional.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+Recall a discovered seal before suggesting examining its crack.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Revealing the entire mystery on the first hint request. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+First hint uses known facts; deeper hints follow explicit request or agreed accessibility preference.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

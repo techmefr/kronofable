@@ -1,18 +1,31 @@
 # timers
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires timers.
+## When / boundary
+A timed choice or reaction window opens. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Use server deadlines, configured per phase; show remaining time and accessibility controls. Resolve early when all required actions arrive.
+1. Select configurable duration by phase and mode.
+2. Communicate server deadline and fallback.
+3. Offer accessibility adjustment before activation.
+4. Resolve early when all eligible actors finish.
+5. Persist deadline and closure.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A reaction window closes early after every eligible player submits.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Restarting a timer on reconnect without explicit policy. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The authoritative deadline survives reconnect and is not extended silently.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

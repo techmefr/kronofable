@@ -1,18 +1,30 @@
 # deductions
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires deductions.
+## When / boundary
+Players combine observations into a theory. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Let players combine evidence freely; confirm supported conclusions without revealing unrelated secrets.
+1. List evidence supporting and contradicting it.
+2. Distinguish possible from established conclusions.
+3. Confirm only warranted facts.
+4. Invite further inquiry when evidence is insufficient.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A wet coat and ferry ticket suggest travel but do not alone prove theft.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Rewriting the culprit to match the first confident theory. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Unsupported deductions remain hypotheses; sufficient evidence unlocks the warranted conclusion.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
