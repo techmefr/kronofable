@@ -1,18 +1,31 @@
 # epic actions
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires epic actions.
+## When / boundary
+A player attempts a high-impact maneuver with a plausible route to a decisive result. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Evaluate setup, feasibility, risk and success. Permit immediate decisive victory when justified; never retain an arbitrary final HP buffer.
+1. Identify desired outcome, leverage, prerequisites and risk.
+2. Communicate material uncertainty before adjudication.
+3. Use the declared resolution mechanism if needed.
+4. On success apply the full justified consequence immediately.
+5. Show the result cinematically only after resolution.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+The group discovers a guardian's control seal, protects the repairer and restores it; the guardian ceases fighting immediately.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Declaring that the seal worked but requiring three more attacks because the boss was scheduled to last longer. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Given established leverage and a successful decisive action, the encounter ends without an extra phase or hidden damage quota; failure preserves a meaningful consequence.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

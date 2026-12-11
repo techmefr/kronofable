@@ -1,18 +1,31 @@
 # knowledge boundaries
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires knowledge boundaries.
+## When / boundary
+Facts are retrieved for a particular character or audience. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Separate world truth, audience information and each character's knowledge; never reveal inaccessible secrets through retrieval.
+1. Filter campaign and visibility before ranking.
+2. Include only known or observed facts.
+3. Distinguish truth from belief.
+4. Avoid leaking through summaries, hints or metadata.
+5. Record source.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A suspect knows their own alibi but not another suspect's secret confession.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Returning an inaccessible secret because it is semantically similar to the query. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Cross-character and cross-campaign fixtures return no restricted fact or revealing metadata.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

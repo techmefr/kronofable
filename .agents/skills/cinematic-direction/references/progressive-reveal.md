@@ -1,18 +1,30 @@
 # progressive reveal
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires progressive reveal.
+## When / boundary
+A discovery can unfold through multiple meaningful sensory beats. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Stage detail, change, scale and confirmation in short beats. Stop early if a player investigates successfully; never delay a warranted discovery.
+1. Sequence detail, anomaly, scale and confirmation as applicable.
+2. Provide actionable cues.
+3. Shorten or skip beats when successful investigation warrants it.
+4. Stop at decision point.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A glint becomes a reflection, then an eye, then the outline of a guardian.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Forcing a five-shot reveal after the player has already identified the creature. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Successful investigation may advance directly to confirmation; no warranted fact is withheld.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

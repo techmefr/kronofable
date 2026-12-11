@@ -1,18 +1,31 @@
 # collaborative world building
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires collaborative world building.
+## When / boundary
+A player offers a setting detail or character background. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Invite optional player contributions about their own background or familiar places. Check consistency and permissions before canonizing them.
+1. Identify ownership and scope.
+2. Check established facts and genre boundaries.
+3. Accept compatible low-impact contributions.
+4. Request approval for material changes.
+5. Record accepted additions with source.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A player invents a childhood bakery in an unnamed district, consistent with the city.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Allowing a player to declare that the secret culprit has already confessed. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+An accepted detail has provenance; a conflicting or secret-changing assertion is rejected or clarified.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

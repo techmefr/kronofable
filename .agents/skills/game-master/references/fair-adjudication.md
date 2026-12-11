@@ -1,18 +1,31 @@
 # fair adjudication
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires fair adjudication.
+## When / boundary
+An action has meaningful uncertainty or cost. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Assess feasibility and stakes before resolution; apply the same criteria to equivalent actions. Do not change difficulty retroactively to force a desired plot.
+1. Identify the rule, feasibility and stakes before deciding.
+2. Distinguish automatic success from contested outcomes.
+3. Use actual random evidence when required.
+4. Explain consequences.
+5. Preserve identical standards for equivalent actors.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A prepared rope makes an easy crossing automatic, while an exposed leap needs a check.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Demanding a roll for an already guaranteed action to manufacture failure. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The trace explains feasibility and rule; no invented roll or post-result difficulty change.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

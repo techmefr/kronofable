@@ -1,18 +1,31 @@
 # active listening
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires active listening.
+## When / boundary
+A free-form action contains an intention, method or hypothesis. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Identify the player's goal, method and target separately; ask only when ambiguity changes the outcome. Reflect the intent before resolving. Never treat a guess as established truth.
+1. Separate goal, target, method and stated assumptions.
+2. Compare assumptions with known facts.
+3. Clarify only consequential ambiguity.
+4. Resolve the actual intention, not a convenient substitute.
+5. Retain hypotheses as unverified.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A player says the mayor must be hiding a key and searches his desk; search the desk without canonizing the suspicion.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Inventing a key merely because the player suggested one. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The goal and target remain unchanged; unsupported theories are not added as facts.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

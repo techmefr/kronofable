@@ -1,18 +1,30 @@
 # squads
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires squads.
+## When / boundary
+Several minor opponents share a coherent role. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Represent minor enemies by shared capabilities, position, morale and objective; split only when individual relevance emerges.
+1. Represent group position, capability, objective and morale.
+2. Resolve changes to the group rather than per-member bookkeeping.
+3. Split only when individual action matters.
+4. Preserve credible remaining membership.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+Three guards form one blocking group; a bribe splits off a named guard.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Maintaining a hidden turn and health bar for every guard despite aggregate modeling. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+One aggregate action per relevant group; splitting preserves identity and avoids duplicate actors.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

@@ -1,18 +1,30 @@
 # framing
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires framing.
+## When / boundary
+An approved event needs a readable visual focal point. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Choose shot scale for the intended information: wide for geography, close for detail. Maintain spatial orientation and avoid implying hidden facts are known.
+1. Choose wide framing for orientation, medium for interactions, close for significant detail.
+2. Link each shot to one information goal.
+3. Maintain spatial anchors.
+4. Remove redundant cuts.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A wide shot establishes a bridge, then a close shot shows a fraying cable.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Showing only a cable close-up before asking which bridge exit to take. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The sequence establishes actionable geography and each shot contributes distinct information.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

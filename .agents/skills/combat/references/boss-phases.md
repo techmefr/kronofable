@@ -1,18 +1,31 @@
 # boss phases
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires boss phases.
+## When / boundary
+A major opponent changes tactics after a meaningful event. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Trigger behavior changes from world events, objectives or lost abilities, not fixed HP thresholds. Allow phases to be skipped.
+1. List capabilities and dependencies.
+2. Identify triggers observable in the fiction.
+3. Resolve the triggering action first.
+4. Remove unavailable capabilities and select a plausible remaining tactic.
+5. Skip every phase made irrelevant by the outcome.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A guardian loses its binding seal and immediately stands down, skipping its planned aerial phase.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Forcing the aerial phase after the guardian has surrendered. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Given a successful surrender, no further hostile phase is emitted; given a broken wing, flight is removed.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

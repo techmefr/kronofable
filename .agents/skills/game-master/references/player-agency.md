@@ -1,18 +1,31 @@
 # player agency
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires player agency.
+## When / boundary
+A player chooses outside suggested options or challenges a planned outcome. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Distinguish suggestions from available actions. Accept free-form alternatives; never silently replace a chosen goal. Explain impossible actions using in-world constraints.
+1. Treat menus as non-exhaustive.
+2. Assess the free action against rules and world affordances.
+3. Explain constraints without choosing for the player.
+4. Apply meaningful consequences.
+5. Preserve the option to refuse.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A player negotiates instead of fighting and obtains a credible compromise.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Rejecting negotiation because the prepared scene requires combat. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+A feasible unlisted action reaches adjudication; no forced player emotion or decision is introduced.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

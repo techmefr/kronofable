@@ -1,18 +1,30 @@
 # ambiguous motion
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires ambiguous motion.
+## When / boundary
+A reveal benefits from temporary uncertainty about relative movement. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Use changing relative scale or reflection to suggest approach without identifying the mover. Resolve ambiguity before players must make an uninformed consequential choice.
+1. Choose a stable visual anchor.
+2. Show changing scale or reflection.
+3. Avoid identifying the moving subject prematurely.
+4. Resolve uncertainty before a consequential choice needs that fact.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+An amber surface reflects approaching silhouettes; a blink reveals the apparent landscape is an eye.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Keeping the threat direction ambiguous while demanding a precise dodge. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+The initial beat permits two plausible readings; the actionable beat resolves the necessary spatial fact.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

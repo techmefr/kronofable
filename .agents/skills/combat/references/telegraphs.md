@@ -1,18 +1,31 @@
 # telegraphs
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires telegraphs.
+## When / boundary
+An impending hazard permits meaningful reaction. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Communicate a threat and its target before a reaction window when feasible; resolve according to the declared timing.
+1. Declare observable warning, target or threatened area and resolution window.
+2. Distinguish certain threat from unknown details.
+3. Collect eligible responses.
+4. Resolve at the established deadline.
+5. Record whether warning changed.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A cracked ceiling sheds dust before a collapse, allowing players to choose cover.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Announcing the warning only after applying unavoidable harm. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Eligible players receive the warning before the response window closes; resolution uses the announced stakes.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.

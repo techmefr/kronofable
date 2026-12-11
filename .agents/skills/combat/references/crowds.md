@@ -1,18 +1,30 @@
 # crowds
 
-Status: authored, evaluation pending.
+Status: expanded guidance; behavioral evaluation pending.
 
-## Purpose and trigger
-Use when the current task requires crowds.
+## When / boundary
+Background actors outnumber the meaningful tactical participants. Skip when the decision is already resolved or another rule owns it. This technique proposes or evaluates a result; the engine owns committed state.
+
+## Required inputs
+Current authorized snapshot and version, declared intention or committed event, relevant rules and known constraints. If necessary evidence is missing, do not invent it.
 
 ## Procedure
-Describe background conflict and update aggregate consequences at meaningful events rather than simulating each actor.
+1. Define aggregate groups, goals and environmental hazards.
+2. Narrate their movement at scene beats.
+3. Resolve only interactions that affect player goals.
+4. Promote an individual to tracked status when a player meaningfully engages them.
 
-## Constraints
-Use authorized context only. Preserve established facts, player agency and applicable resource limits. Do not invent a successful execution or modify state outside engine contracts.
+## Example
+A market crowd blocks the exit until a bell clears a path; only the gatekeeper receives an individual action.
 
-## Validation
-Review the proposed outcome against the procedure above and the campaign's canonical state. Record any unmet condition for evaluation.
+## Failure mode
+Rolling separately for forty spectators each round. This breaks the technique's purpose and must be rejected or explicitly corrected before acceptance.
+
+## Acceptance fixture
+Adding fifty irrelevant bystanders does not increase individual action count; an approached witness becomes a tracked entity.
+
+## Output / trace
+Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
 ## Provenance
-Original Kronofable guidance; no third-party text or examples reproduced. See repository research policy.
+Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
