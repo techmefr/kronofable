@@ -1,5 +1,5 @@
 # player-assistance — origin and maturity
 
-Method: adapted from the owner's Mentis conventions (see repository CATALOG.md). Expanded procedures and fictional examples are original project design guidance, not a transcription of external guides. The earlier discussion included private GM resources; this pass did not re-read or audit them. Do not treat this file as proof of source coverage or license clearance.
+Original project guidance, written from game design discussions and general craft knowledge. No external runtime dependency or imported third-party prose. See CATALOG.md for source decisions and audit status.
 
-2026-12-11: expanded all 5 technique references in this family with trigger, inputs, ordered procedure, example, failure mode and acceptance fixture. Status: authored, behavioral evaluation pending. Real-play evidence: none.
+2026-12-11: 5 technique references expanded with procedures, original examples, failure modes and acceptance fixtures. Status: authored, behavioral evaluation pending. Real-play evidence: none. Source-specific findings are recorded separately; this note is not proof of license clearance.

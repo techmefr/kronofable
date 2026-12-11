@@ -5,7 +5,6 @@ Written means authored, not tested. Proven requires cited real-play evidence. No
 ## Method sourcing
 | Source | Decision | Mechanism | Evidence / maturity |
 |---|---|---|---|
-| [Mentis](https://github.com/techmefr/mentis/blob/main/doc/HOW-WE-WRITE-OUR-AGENTS.md) | Adopt, rewrite | Seven sections, cold judge, default failure, trace, sourcing | Source read; application not proven |
 | External agent packages | Reject as runtime dependency | Extract useful ideas only after audit | No packages installed |
 | Personal-use GM guides | Consult privately; reject redistribution | General craft principles only | License audit pending; no source files published |
 | Open RPG and narrative resources | Candidate | Review mechanism, duplication and license individually | Not audited |

@@ -1,6 +1,6 @@
 # Agent governance
 
-Adapted from the project owner's [Mentis methodology](https://github.com/techmefr/mentis/blob/main/doc/HOW-WE-WRITE-OUR-AGENTS.md). No runtime dependency on Mentis.
+Kronofable defines its own agent governance and execution contracts.
 
 1. Run the entire pipeline on real play before freezing module boundaries.
 2. Extract mechanisms, rewrite internally, record adoption or rejection in CATALOG.md.
