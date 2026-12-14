@@ -26,5 +26,10 @@ Equivalent inputs resolve consistently and unknown rule versions fail safely.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Contextual traits: cite the established trait, explain its relevance to the declared action, and change an available approach or consequence only when the fiction supports it. A trait is not an automatic bonus or permission to override an absolute rule. Acceptance: a trusted courier can request access from a familiar contact but cannot automatically bypass an unrelated locked gate.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

@@ -27,5 +27,10 @@ Reward unlocks a meaningful option without invalidating earlier choices.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Voluntary commitments: record a player-chosen objective, evidence of meaningful advancement and a possible completion or abandonment condition. Progress may come from repair, discovery, alliances or travel as well as conflict. No mandatory oath or numerical meter. Acceptance: returning a borrowed tool can complete a commitment without combat; abandoning it does not fabricate completion.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

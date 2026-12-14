@@ -7,7 +7,7 @@ Written means authored, not tested. Proven requires cited real-play evidence. No
 |---|---|---|---|
 | External agent packages | Reject as runtime dependency | Extract useful ideas only after audit | No packages installed |
 | Personal-use GM guides | Consult privately; reject redistribution | General craft principles only | License audit pending; no source files published |
-| Open RPG and narrative resources | Candidate | Review mechanism, duplication and license individually | Not audited |
+| Open RPG and narrative resources | Adopt selected mechanisms; reject imports | Ten registered public source families reviewed; see references/public-source-audit.md | Scope-limited audit complete; no behavioral proof or blanket rights clearance |
 
 ## Agents
 | Role | Maturity | Evidence |

@@ -8,8 +8,8 @@ Status must be backed by a commit, test run or independent evidence. Written is 
 - [x] Remove external methodology branding from agent method, catalog and family provenance
 - [ ] Scan remaining repository text for residual branding
 - [x] Read supplied GM guides and record individual source decisions (references/source-audit.md; humor catalog sampled, not line-by-line)
-- [ ] Audit public primary sources and licenses; identify uncovered mechanisms (initial four-source review recorded; broader candidate and legal audit pending)
-- [x] Extend knowledge only where a genuine gap exists (11 existing references extended)
+- [x] Review all currently registered public source families, record rights boundaries and identify gaps (references/public-source-audit.md; unknown rights recorded, no copying; not legal clearance or full rulebook audit)
+- [x] Extend knowledge only where a genuine gap exists (18 existing references extended across supplied and public audits)
 - [ ] Convert acceptance fixtures to executable evaluations (17 new deterministic fixtures across two test files; remaining full catalog and live model coverage pending)
 - [ ] Run independent model evaluations and human playtests
 

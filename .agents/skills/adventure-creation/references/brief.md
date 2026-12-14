@@ -26,5 +26,10 @@ The brief states constraints and measurable completion criteria before scene des
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Preparation budget: prioritize current objectives, actors, evidence routes and a small set of reusable uncommitted details; defer distant branches until relevant. Distinguish canon from preparation options. Acceptance: an unused encounter can be dropped entirely without breaking the adventure or forcing convergence.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

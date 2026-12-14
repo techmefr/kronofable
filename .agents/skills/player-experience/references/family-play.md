@@ -26,5 +26,10 @@ Content matches explicit settings and younger participants have meaningful choic
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Session setup: ask for optional content boundaries and desired tone, provide a simple way to stop or redirect a scene, and keep preferences separate from fictional facts. Never require a reason for a boundary. Acceptance: a request to avoid graphic harm is honored without removing meaningful non-graphic choices.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

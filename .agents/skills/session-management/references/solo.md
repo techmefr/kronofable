@@ -27,5 +27,10 @@ A valid solo action resolves without quorum; companions do not override the huma
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Uncertainty prompts: distinguish facts already committed (retrieve them), facts knowable by current observation (reveal them), and genuinely unresolved outcomes (use a bounded neutral prompt only when needed). Record any resulting event once and allow the player to choose their response. Acceptance: a known bridge does not disappear on a new oracle result; an undecided encounter may vary without contradicting canon.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

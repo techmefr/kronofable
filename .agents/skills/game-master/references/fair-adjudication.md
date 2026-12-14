@@ -27,5 +27,10 @@ The trace explains feasibility and rule; no invented roll or post-result difficu
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Informed risk: explain obvious relevant hazards and foreseeable costs before a consequential choice, unless legitimately hidden from the character. Resolve feasible uncontested actions directly. Use uncertainty resolution only where outcomes genuinely differ. Acceptance: walking through an unlocked unguarded doorway requires no roll; an observable unstable floor is disclosed before crossing.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.

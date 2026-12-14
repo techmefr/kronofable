@@ -27,5 +27,10 @@ Restored state equals committed state; no extra event or charge is produced by r
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Public audit extension
+Preference continuity: offer a recap and the option to revise pacing, boundaries or accessibility preferences after a break; do not infer diagnoses or expose one player's private preferences to others. Acceptance: declining the recap or changing a timer preference causes no fictional punishment.
+
 ## Provenance
 Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+
+Public mechanism audit: repository references/public-source-audit.md; original adaptation, no external text imported. Behavioral evaluation pending.
