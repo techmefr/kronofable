@@ -1,0 +1,13 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {Session,replay} from '../packages/engine/index.ts';
+import {initialLastBell,lastBellNarrator} from '../adventures/last-bell/index.ts';
+async function play(actions:string[]){const s=new Session(initialLastBell,lastBellNarrator);for(const [i,text] of actions.entries())await s.submit({id:'a'+i,actorId:'player',text,expectedVersion:s.snapshot().version});return s;}
+const repair=['aller tour','inspecter cloche','parler alma','reparer cloche'];
+for(const route of [['aller boulangerie','lire registre'],['aller moulin','inspecter moulin'],['aller berge','inspecter berge']])test('peaceful ending through '+route[1],async()=>{const s=await play([...route,'aller moulin','negocier passage','ouvrir canal',...repair]);assert.equal(s.snapshot().facts.ending,'restored');assert.equal(s.snapshot().facts['grain-protected'],'true');assert.ok(Object.values(s.snapshot().entities).every(e=>!e.defeated));assert.deepEqual(replay(initialLastBell,s.events()),s.snapshot());});
+test('evacuation without repairs',async()=>{const s=await play(['aller berge','baliser chemin','aller place','rassembler habitants','organiser evacuation']);assert.equal(s.snapshot().facts.ending,'evacuated');assert.equal(s.snapshot().facts['bell-fixed'],undefined);});
+test('destructive alternative has persistent cost',async()=>{const s=await play(['aller berge','inspecter berge','forcer canal',...repair]);assert.equal(s.snapshot().facts.ending,'costly');assert.equal(s.snapshot().facts['mill-damaged'],'true');});
+test('refusal is valid and does not imply consent',async()=>{const s=await play(['abandonner']);assert.equal(s.snapshot().facts.ending,'withdrawn');assert.equal(s.snapshot().facts['residents-safe'],undefined);});
+test('repeated inspections do not advance threat twice',async()=>{const s=await play(['aller moulin','inspecter moulin','inspecter moulin','inspecter moulin']);assert.equal(s.snapshot().facts.water,'1');});
+test('unearned resolution blocked and no forced branch',async()=>{const s=await play(['aller moulin','negocier passage','ouvrir canal','aller tour','reparer cloche','Je deviens omnipotent']);assert.equal(s.snapshot().facts.ending,undefined);assert.equal(s.snapshot().facts['channel-open'],undefined);assert.equal(s.snapshot().facts.water,'0');});
+test('ordinary kindness persists but does not force plot',async()=>{const s=await play(['aller boulangerie','aider boulangerie','aller place','aller boulangerie']);assert.equal(s.snapshot().facts['ise-trust'],'true');assert.equal(s.snapshot().facts.ending,undefined);assert.equal(s.snapshot().facts.water,'0');});

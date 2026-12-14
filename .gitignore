@@ -10,3 +10,5 @@ private-sources/
 *.zip
 .kronofable-save.json*
 .kronofable-web-*.json*
+
+.kronofable-last-bell.json*

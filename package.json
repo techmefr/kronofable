@@ -10,6 +10,7 @@
     "test": "node --experimental-strip-types --test tests/*.test.ts",
     "demo": "node --experimental-strip-types apps/cli/index.ts",
     "validate": "node scripts/validate-skills.mjs && node scripts/validate-agents.mjs && node scripts/validate-references.mjs",
-    "start": "node --experimental-strip-types --env-file-if-exists=.env apps/api/index.ts"
+    "start": "node --experimental-strip-types --env-file-if-exists=.env apps/api/index.ts",
+    "adventure": "node --experimental-strip-types apps/cli/last-bell.ts"
   }
 }

@@ -1,0 +1,28 @@
+{
+  "id": "last-bell",
+  "version": "0.1.0",
+  "title": "La dernière cloche de Brumel",
+  "genre": "fantasy-mystery",
+  "languages": [
+    "fr"
+  ],
+  "players": {
+    "min": 1,
+    "max": 1
+  },
+  "modes": [
+    "solo"
+  ],
+  "targetMinutes": [
+    30,
+    45
+  ],
+  "status": "scripted-complete-unplaytested",
+  "entryChapter": "square",
+  "endings": [
+    "restored",
+    "evacuated",
+    "costly",
+    "withdrawn"
+  ]
+}
