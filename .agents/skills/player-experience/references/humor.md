@@ -26,5 +26,8 @@ Humor fits agreed tone and does not remove agency or dignity.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Everyday incongruity
+Build an original institution with a recognizable mundane function, then derive a single surprising detail from the world's own constraints. Avoid borrowed franchise characters, trademarks and slogans. Let the joke remain optional background unless it creates an actual affordance. Acceptance: removing the joke leaves a coherent service and does not invalidate progression.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

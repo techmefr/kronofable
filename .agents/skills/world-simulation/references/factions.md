@@ -27,5 +27,8 @@ Only affected and informed factions respond; resource and relationship changes p
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Economy and dependency
+Represent influence as descriptive standing plus evidence, supply dependencies and commitments, not a universal numeric ranking. When a trade route closes, identify which services depend on it and which alternatives exist; update only affected factions. Distinguish public reputation from internal resources. Example: a paper cooperative loses access to pulp but negotiates a substitute with a reed grower. Acceptance: a blocked supply affects relevant goods, not unrelated factions; a successful negotiation can resolve the dependency.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

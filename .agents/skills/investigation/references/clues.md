@@ -27,5 +27,8 @@ At least one plausible alternative remains after a failed route; discovery is so
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Evidence matrix
+For each essential inference, define multiple independent sources (aim for three when feasible), their access conditions and what each establishes. Do not relocate committed evidence; an unplaced optional lead may be discovered through a credible action. Mark claims as claims, not truth. Acceptance: remove any one source and demonstrate a remaining path; an unrelated action does not automatically award evidence.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

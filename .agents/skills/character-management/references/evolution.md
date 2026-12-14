@@ -27,5 +27,8 @@ Updated behavior and relationship persist after reload and trace to the trigger.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Context-specific trust
+Keep relationship changes scoped to the people and circumstances that caused them. A cautious ferryman may trust one passenger without becoming universally reckless. Store the trigger and observable behavior; distinguish private intent from public observation. Acceptance: trust earned by actor A does not transfer to unrelated actor B without evidence.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

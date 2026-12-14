@@ -26,5 +26,8 @@ An equivalent untimed or text route exists where feasible; no diagnosis is infer
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Session transitions and optional support
+Present location, active goal, salient observable cue and at least one available action. Offer a concise recap on entry and closure, a persistent journal, adjustable or absent timers and optional shared responsibilities. Keep free-form input. Do not infer a diagnosis from player behavior or force a pause or role. Acceptance: a returning player can identify what to do without reading the whole transcript; declining help leaves play unchanged.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

@@ -27,5 +27,8 @@ Revisits reflect committed changes and unchanged constraints; no unexplained res
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Everyday continuity
+Maintain a location's ordinary services, opening conditions, inhabitants, routines and player-created commitments. Record an ordinary interaction even when it yields no combat reward. On revisit, show a familiar detail and only changes supported by elapsed fictional time or events. A cherished place can be threatened, repaired or abandoned through causal choices; never manufacture attachment by dictating player feelings. Example: the tea seller remembers a returned cup and later offers a dry room. Acceptance: the promise and service survive reload; a threat does not arise solely because the player likes the place.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

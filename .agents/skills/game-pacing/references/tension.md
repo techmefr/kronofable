@@ -26,5 +26,8 @@ The scene offers actionable decisions and relief after resolved threats.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## World milestones
+Track explicit fictional triggers and dependencies for threats or projects, not automatic increments per chat message. Show observable changes when warranted, allow successful intervention to skip remaining milestones, and stop when resolved. Never use a milestone counter as an opponent's hidden health. Acceptance: a decisive repair ends a threatened failure immediately; asking for a recap does not advance fictional time.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

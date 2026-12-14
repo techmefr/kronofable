@@ -27,5 +27,8 @@ Reward occurs once and reflects the committed outcome.
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Noncombat value
+Compare rewards to the objective and sacrifice, not violence. Information, trusted relationships, access, repaired services and future choices can exceed material rewards. A peaceful solution may be more valuable than defeating an opponent; never grant a combat bonus merely because combat happened. Record reward ownership and source. Acceptance: restoring a public service can earn more future access than breaking its guardian.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

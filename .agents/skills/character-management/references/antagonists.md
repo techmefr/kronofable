@@ -27,5 +27,8 @@ Disrupting a prerequisite changes the agenda; credible nonviolent resolution rem
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Leverage and stakes
+For a significant opposing actor, define at least one discoverable dependency, an actionable way to affect it and the resulting cost or tradeoff. Personal stakes require established relationships and agreed boundaries. Allow a credible agreement, changed motive or removal of prerequisite to terminate opposition. Do not prescribe hatred. Acceptance: a discovered alternative supply can invalidate a coercive bargain without a fight.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.

@@ -26,5 +26,8 @@ Equivalent uses obey the same limits; exceptions have explicit rule support and 
 ## Output / trace
 Return the decision, supporting fact or event references, proposed changes (if any), and uncertainty. Evidence missing means unproven, not PASS.
 
+## Practical capability contract
+Define a capability's access requirements, permitted effects, limits, resource use, observable traces and failed-use outcomes. Separate physical possibility from permission and resource availability. Explain how institutions respond to its use without treating every member alike. Acceptance: repeated equivalent uses have consistent limits; a forbidden or unsupported effect cannot be canonized by narration alone.
+
 ## Provenance
-Original Kronofable design guidance and invented examples. See [origin](origin.md). No third-party prose reproduced.
+Original Kronofable design guidance and invented examples. Source decisions for this extension are recorded in the repository references/source-audit.md. See [origin](origin.md). No third-party prose reproduced.
