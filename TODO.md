@@ -7,17 +7,17 @@ Status must be backed by a commit, test run or independent evidence. Written is 
 - [x] Structural CI (run 48752907859)
 - [x] Remove external methodology branding from agent method, catalog and family provenance
 - [ ] Scan remaining repository text for residual branding
-- [ ] Read supplied GM guides and record individual source decisions
-- [ ] Audit public primary sources and licenses; identify uncovered mechanisms
-- [ ] Extend knowledge only where a genuine gap exists
-- [ ] Convert acceptance fixtures to executable evaluations
+- [x] Read supplied GM guides and record individual source decisions (references/source-audit.md; humor catalog sampled, not line-by-line)
+- [ ] Audit public primary sources and licenses; identify uncovered mechanisms (initial four-source review recorded; broader candidate and legal audit pending)
+- [x] Extend knowledge only where a genuine gap exists (11 existing references extended)
+- [ ] Convert acceptance fixtures to executable evaluations (17 new deterministic fixtures across two test files; remaining full catalog and live model coverage pending)
 - [ ] Run independent model evaluations and human playtests
 
 ## P1 — First full playable
 - [x] Local web and scripted adventure, optional JSON model adapter, event save/replay
 - [ ] Real-provider smoke test with authorized credentials
 - [ ] PostgreSQL event store, scoped retrieval and pgvector
-- [ ] 30–45 minute original adventure with multiple outcomes
+- [x] Author original adventure with multiple outcomes (La dernière cloche de Brumel, 30–45 minute target, offline CLI; duration unverified)
 - [ ] Authentication and campaign permissions
 - [ ] End-to-end playtest, cost and latency traces
 

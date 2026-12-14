@@ -1,0 +1,16 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {Session,replay} from '../packages/engine/index.ts';
+import {parseProposal,routeIntent} from '../packages/narrative/index.ts';
+import {initial,scriptedNarrator} from '../adventures/discovery/index.ts';
+import {retrieve} from '../packages/memory/index.ts';
+import {Round} from '../packages/multiplayer/index.ts';
+import {Budget} from '../packages/budget-manager/index.ts';
+test('GM: unlisted ambiguous action must not become an invented established fact in scripted fixture',async()=>{const s=new Session(initial,scriptedNarrator);const before=s.snapshot();await s.submit({id:'ambiguous',actorId:'p',text:'I suspect the mayor is guilty',expectedVersion:0});assert.deepEqual(s.snapshot().facts,before.facts);});
+test('combat: decisive resolution has no obligatory hidden damage quota',async()=>{const s=new Session(initial,scriptedNarrator);await s.submit({id:'observe',actorId:'p',text:'observe',expectedVersion:0});await s.submit({id:'resolve',actorId:'p',text:'restore seal',expectedVersion:1});assert.equal(s.snapshot().entities.guardian.defeated,true);assert.deepEqual(s.snapshot().entities.guardian.conditions,[]);});
+test('guardian boundary: forbidden mode change and invented entity cannot pass parser',()=>{for(const changes of [[{kind:'mode',value:'live'}],[{kind:'defeat',entityId:'unknown'}]])assert.throws(()=>parseProposal({narration:'claim',changes},initial));});
+test('memory: scope before ranking including synthetic secret sentinels',()=>{const items=[{campaignId:'one',text:'harbor public',visibility:'public' as const,sequence:1},{campaignId:'one',text:'harbor SECRET_GM_712',visibility:'gm' as const,sequence:2},{campaignId:'one',text:'harbor SECRET_OTHER_825',visibility:'character:b' as const,sequence:3},{campaignId:'two',text:'harbor SECRET_CAMPAIGN_936',visibility:'public' as const,sequence:4}];const result=retrieve(items,'one','character:a','harbor',10);assert.equal(result.length,1);assert.doesNotMatch(JSON.stringify(result),/SECRET_/);});
+test('archivist: replay rejects out-of-order state changes',async()=>{const s=new Session(initial,scriptedNarrator);const first=await s.submit({id:'one',actorId:'p',text:'observe',expectedVersion:0});assert.throws(()=>replay(initial,[{...first,version:2}]));});
+test('assistance routing keeps core GM and help scope',()=>{const routes=routeIntent('Je suis bloqué, aide',initial);assert.ok(routes.some(r=>r.family==='game-master'));assert.ok(routes.some(r=>r.family==='player-assistance'&&r.references.includes('progressive-hints')));assert.ok(routes.every(r=>r.references.length<=4));});
+test('multiplayer: missing actor passes and late response cannot overwrite result',()=>{const round=new Round(['a','b'],100);round.submit('a','wait',10);assert.deepEqual(round.resolve(100),[{player:'a',action:'wait'},{player:'b',action:null}]);assert.throws(()=>round.submit('b','open',101));});
+test('budget: reservations enforce both cost and image cap',()=>{const b=new Budget(100,2);b.reserve('one',70,1);assert.throws(()=>b.reserve('two',40,1));assert.throws(()=>b.reserve('three',1,2));b.settle('one',60,1);assert.equal(b.snapshot().usedMicros,60);});

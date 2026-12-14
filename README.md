@@ -26,3 +26,7 @@ Open http://127.0.0.1:4173. The local French-first web game runs offline by defa
 - [Constitution](.specify/memory/constitution.md)
 
 21 skill families and 122 technique references are authored. Their real-play maturity remains unproven. No third-party PDF is distributed.
+
+## Original discovery adventure
+
+Run `npm run adventure` for the French offline solo chapter [La dernière cloche de Brumel](adventures/last-bell/README.md). Four endings, persistent choices and independent clue routes. Target 30–45 minutes; human playtest pending. See [source audit](references/source-audit.md), [behavioral coverage](evals/behavioral-coverage.md) and [delivery checklist](TODO.md).
